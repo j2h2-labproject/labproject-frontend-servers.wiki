@@ -1,1 +1,1 @@
-Wiki
+The front-end server is what the user will see and interact with. This server contains the UI interfaces, as well as managing users, permissions, groups, labs and so on.
