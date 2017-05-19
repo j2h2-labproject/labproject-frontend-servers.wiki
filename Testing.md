@@ -1,1 +1,1 @@
-Testing is done with [Mocha](https://mochajs.org/). Running `mocha` in the root directory of the project should run the test suite.
+Testing is done with [Mocha](https://mochajs.org/). Running `mocha` in the root directory of the project should run the test suite. Testing the frontend server does require a working backend server configured in `config.js`.
